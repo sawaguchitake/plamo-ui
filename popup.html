@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plamo Translate</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>翻訳</h1>
+      <label for="inputSource">翻訳元</label>
+      <textarea id="inputSource" placeholder="翻訳したいテキストを入力してください" rows="6"></textarea>
+
+      <div class="controls">
+        <button id="btnTranslate">翻訳</button>
+        <button id="btnCopy">コピー</button>
+        <span id="statusMsg" class="status"></span>
+      </div>
+
+      <label for="outputResult">翻訳結果</label>
+      <textarea id="outputResult" rows="6" readonly></textarea>
+
+      <details id="historySection" class="history">
+        <summary>翻訳履歴</summary>
+        <div id="historyList" class="history-list"></div>
+        <div class="history-controls">
+          <button id="btnClearHistory">履歴クリア</button>
+        </div>
+      </details>
+    </div>
+
+    <script src="popup.js" defer></script>
+  </body>
+</html>
